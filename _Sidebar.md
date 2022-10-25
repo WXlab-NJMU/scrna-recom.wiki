@@ -4,7 +4,7 @@ Two packages are included: scrnaRecom (R) and pyscrnarecom (Python)
 ***
 
 ## scrnaRecom
-Excutable commands are available under the **scrnaRecom/exec** folder after installation, that is _$(HOME)/miniconda3/envs/scrna-recom/lib/R/library/scrnaRecom/exec/_ if you followed our guide for installation. Please add that folder in your environment path.
+Excutable commands are available under the **scrnaRecom/exec** folder after installation.
 
 ### quality control
 ### remove doublet
