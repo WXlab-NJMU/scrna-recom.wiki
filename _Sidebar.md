@@ -1,10 +1,11 @@
 # Packages
 ## pyscrnarecom
-- basic
+basic
 
 ## scrnaRecom
-- qc
-- integration
-- debatch
-- cluster
-- annotation
+quality control
+remove doublet
+integration
+debatch
+cluster
+annotation
