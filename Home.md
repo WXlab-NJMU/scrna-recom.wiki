@@ -1,6 +1,28 @@
 # scrna-recom
+> A collected resource for scRNA-seq data analysis with biomedical applications 
+
+## packages
+We provide two packages wrapped with common used tools in scRNA-seq analysis.
+- ***scrnaRecom***
+  - **qc**: DoubletFinder, Seurat
+  - **integration**: liger and harmony
+  - **normalization, reduction and cluster**: Seurat
+  - **cell annotation**: singR and scCATCH
+  - **trajectory prediction**: Monocle3
+  - **cell communication**: CellChat
+  - **metabolic flux**: scMetabolism
+
+- ***pyscrnarecom***
+  - **rawdata**: cellranger
+  - **qc, normalization, reduction and cluster**: scanpy
+  - **regulon analysis**: pySCENIC
+  - **trajectory prediction**: scVelo
+  - **metabolic analysis**: scFEA
 
 
-- pyscrnarecom
-- scrnaRecom
+## Workflow
+
+<img src="https://github.com/Sue9104/scrna/blob/main/img/workflow.png" width="50%" height="80%">
+
+
 
