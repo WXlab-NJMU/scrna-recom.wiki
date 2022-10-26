@@ -1,4 +1,5 @@
 # Quality Control
+
 > Seurat
 > DoubletFinder
 
@@ -16,7 +17,9 @@ Two modes are supported:
 ```sh
 Rscript quality-control.R <csv> <outdir> <project> [options]
 
+
 scRNA-seq quality control using Seurat
+
 positional arguments:
   csv              csv file including sample, path, qc thresolds(specific to a single sample)
   outdir           output result folder
@@ -56,7 +59,9 @@ Rscript quality-control.R examples/qc.input.csv ~/tests/quality-control test
 ```sh
 Rscript remove-doublet.R <input> <outdir> <project> [options]
 
+
 scRNA-seq Doublet Removal using DoubletFinder
+
 positional arguments:
   input            input seurat rds file
   outdir           output result folder
