@@ -1,7 +1,6 @@
 # Quality Control
 
-> Seurat
-> DoubletFinder
+> Tools: Seurat、DoubletFinder
 
 ## Quality control using Seurat
 
@@ -71,7 +70,6 @@ flags:
   -h, --help       show this help message and exit
 
 optional arguments:
-  -x, --opts       RDS file containing argument values
   -d, --dims       npcs in Seurat::RunPCA, default is 50 [default: 50]
   -n, --nfeatures  number of variable features to use for scaledata and
                    pca, default is 2000 [default: 2000]
