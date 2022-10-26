@@ -7,7 +7,7 @@ We provide two packages wrapped with common used tools in scRNA-seq analysis.
   - **qc**: DoubletFinder, Seurat
   - **integration**: liger and harmony
   - **normalization, reduction and cluster**: Seurat
-  - **cell annotation**: singR and scCATCH
+  - **cell annotation**: singleR，scCATCH, CellMarker
   - **trajectory prediction**: Monocle3
   - **cell communication**: CellChat
   - **metabolic flux**: scMetabolism
