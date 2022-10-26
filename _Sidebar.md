@@ -7,7 +7,6 @@ Two packages are included: scrnaRecom (R) and pyscrnarecom (Python)
 Excutable commands are available under the **scrnaRecom/exec** folder after installation.
 
 ### [quality control](https://github.com/WXlab-NJMU/scrna-recom/wiki/quality-control)
-### remove doublet
 ### integration
 ### debatch
 ### cluster
