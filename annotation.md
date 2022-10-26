@@ -1,0 +1,71 @@
+# Celltype Annotation
+> Tools: SingleR, scCATCH, CellMarker, SelfMarker
+>
+> CellMarker plots the distribution with markers published on [CellMarker](http://bio-bigdata.hrbmu.edu.cn/CellMarker/)
+>
+> SelfMarker is recommended if you have customized markers.
+
+
+## Usages
+
+```sh
+ Rscript anno-celltype.R <input> <outdir> <project> [options]
+
+
+scRNA-seq Celltype Annotation using SingleR, scCATCH, CellMarker
+
+positional arguments:
+  input            input seurat rds file
+  outdir           output result folder
+  project          project name
+
+flags:
+  -h, --help       show this help message and exit
+
+optional arguments:
+  -m, --method     SingleR, scCATCH, CellMarker, SelfMarker [default: SingleR]
+  -s, --species    Human or Mouse [default: Human]
+  -r, --reference  set when using SingleR, 
+                   HumanPrimaryCellAtlasData(general)、
+                   BlueprintEncodeData (pure stroma and immune)、
+                   MouseRNAseqData (low-resolution bulk tissues)、 
+                   DatabaseImmuneCellExpressionData(mouse immune cells with exhaustive coverage)、
+                   DatabaseImmuneCellExpressionData(CD4+ T cell subsets)、 
+                   NovershternHematopoieticData (greatest resolution for myeloid and progenitor cells)、 
+                   MonacoImmuneData (best coverages for a typical PBMC sample) 
+                  [default: combined]
+  -l, --level      set when using SingleR, 
+                   main (broad), fine (fine-grained), ont (standard in Cell Ontology)
+                   [default: main]
+  -t, --tissue     tissue name, set when using scCATCH or CellMarker
+  --minpct         set when using scCATCH, 
+                   Include the gene detected in at least this many cells in each cluster 
+                   [default: 0.25]
+  --logfc          set when using scCATCH, 
+                   Include the gene with at least this fold change of average gene expression compared to every other clusters 
+                   [default: 0.25]
+  -p, --pvalue     set when using scCATCH, 
+                   Include the significantly highly expressed gene from wilcox test compared to every other clusters
+                   [default: 0.05]
+  --plot           features to plot on umap 
+                   [default: (nFeature_RNA,percent.mt,percent.rb)]
+  --markerfile     set when using SelfMarker, local marker xlsx files, including cell_name,marker_genes
+```
+
+## Examples
+
+```sh
+ # SingleR
+ Rscript anno-celltype.R input.rds ~/tests/annotation test --method SingleR --species Human --reference combined --level main
+
+ # scCATCH
+ Rscript anno-celltype.R input.rds ~/tests/annotation test --method scCATCH --species Human --tissue Blood --minpct 0.25 --logfc 0.25 --pvalue 
+ 0.05
+ 
+ # CellMarker
+ Rscript anno-celltype.R input.rds ~/tests/annotation test --method CellMarker --species Human --tissue Blood
+
+ # SelfMarker
+ Rscript anno-celltype.R input.rds ~/tests/annotation test --method SelfMarker --species Human --tissue Blood --markerfile examples/self_markers.xlsx
+
+```
