@@ -6,7 +6,7 @@ We provide two packages wrapped with common used tools in scRNA-seq analysis.
 - ***scrnaRecom (R)***
   - **quality control**: DoubletFinder, Seurat
   - **integration**: Seurat CCA, Seurat RPCA, Liger and Harmony
-  - **clustering**: Seurat
+  - **reduction and clustering**: Seurat
   - **cell annotation**: singleR，scCATCH, CellMarker
   - **trajectory prediction**: Monocle3
   - **cell communication**: CellChat
