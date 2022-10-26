@@ -13,7 +13,7 @@ We provide two packages wrapped with common used tools in scRNA-seq analysis.
   - **metabolic flux**: scMetabolism
 
 - ***pyscrnarecom***
-  - **rawdata**: cellranger
+  - **rawdata analysis**: cellranger
   - **quality control, reduction and cluster**: scanpy
   - **regulon analysis**: pySCENIC
   - **trajectory prediction**: scVelo
