@@ -1,1 +1,49 @@
 # Quality Control
+> Seurat
+
+Thresolds: 
+- **barcodes**: max.genes, min.genes, max.mt, max.hb
+- **genes**: max.counts, min.counts, and min.cells
+
+Two modes are supported:
+- set common thresolds for grouped samples using command parameters
+- specify thresolds for a single sample in csv file
+
+## Usages
+```sh
+Rscript quality-control.R <csv> <outdir> <project> [options]
+
+scRNA-seq quality control using Seurat
+positional arguments:
+  csv              csv file including sample, path, qc thresolds(specific to a single sample)
+  outdir           output result folder
+  project          project name
+
+flags:
+  -h, --help       show this help message and exit
+
+optional arguments:
+  --max.genes  nFeature_RNA maximum [default: 5000]
+  --min.genes      nFeature_RNA minimum [default: 200]
+  --max.counts     nCount_RNA maximum [default: 40000]
+  --min.counts     nCount_RNA minimum [default: 500]
+  --min.cells      cell minimum [default: 3]
+  --max.mt         percent of maximum mt genes [default: 20]
+  --max.hb         percent of maximum hb genes [default: 10]
+```
+
+### csv format
+- sample: sample name
+- path: cellranger matrix folder, including genes.tsv, barcodes.tsv, matrix.mtx
+- qc: specified thresolds for this sample, use & for multiple parameters
+
+```
+sample,path,qc
+ctrl,examples/ctrl,max.genes=6000&max.mt=15
+stim,examples/stim,
+```
+
+## Examples
+```sh
+Rscript quality-control.R examples/qc.input.csv ~/tests test
+```
