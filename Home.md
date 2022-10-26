@@ -3,7 +3,7 @@
 
 ## packages
 We provide two packages wrapped with common used tools in scRNA-seq analysis.
-- ***scrnaRecom***
+- ***scrnaRecom (R)***
   - **quality control**: DoubletFinder, Seurat
   - **integration**: Seurat CCA, Seurat RPCA, Liger and Harmony
   - **clustering**: Seurat
@@ -12,7 +12,7 @@ We provide two packages wrapped with common used tools in scRNA-seq analysis.
   - **cell communication**: CellChat
   - **metabolic flux**: scMetabolism
 
-- ***pyscrnarecom***
+- ***pyscrnarecom (Python)***
   - **rawdata analysis**: cellranger
   - **quality control, reduction and cluster**: scanpy
   - **regulon analysis**: pySCENIC
