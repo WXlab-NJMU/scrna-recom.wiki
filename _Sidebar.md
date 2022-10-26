@@ -8,8 +8,8 @@ Excutable commands are available under the **scrnaRecom/exec** folder after inst
 
 ### [quality control](https://github.com/WXlab-NJMU/scrna-recom/wiki/quality-control)
 ### [integration](https://github.com/WXlab-NJMU/scrna-recom/wiki/integration)
-### cluster
-### annotation
+### [reduction and clustering](https://github.com/WXlab-NJMU/scrna-recom/wiki/clustering)
+### [cell annotation](https://github.com/WXlab-NJMU/scrna-recom/wiki/annotation)
 
 ***
 
@@ -17,6 +17,6 @@ Excutable commands are available under the **scrnaRecom/exec** folder after inst
 Excutable commands are available under the current environment after installation.
 
 ### [raw data analysis](https://github.com/WXlab-NJMU/scrna-recom/wiki/raw-data-analysis)
-### basic
+### [basic analysis: qc, reduction, and clustering](https://github.com/WXlab-NJMU/scrna-recom/wiki/basic-analysis)
 
 
