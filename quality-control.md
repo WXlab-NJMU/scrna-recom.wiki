@@ -1,5 +1,8 @@
 # Quality Control
 > Seurat
+> DoubletFinder
+
+## Quality control using Seurat
 
 Thresolds: 
 - **barcodes**: max.genes, min.genes, max.mt, max.hb
@@ -9,7 +12,7 @@ Two modes are supported:
 - set common thresolds for grouped samples using command parameters
 - specify thresolds for a single sample in csv file
 
-## Usages
+### Usages
 ```sh
 Rscript quality-control.R <csv> <outdir> <project> [options]
 
@@ -43,7 +46,32 @@ ctrl,examples/ctrl,max.genes=6000&max.mt=15
 stim,examples/stim,
 ```
 
-## Examples
+### Examples
 ```sh
-Rscript quality-control.R examples/qc.input.csv ~/tests test
+Rscript quality-control.R examples/qc.input.csv ~/tests/quality-control test
+```
+
+## Remove doublet using DoubletFinder
+### Usages
+```sh
+Rscript remove-doublet.R <input> <outdir> <project> [options]
+
+scRNA-seq Doublet Removal using DoubletFinder
+positional arguments:
+  input            input seurat rds file
+  outdir           output result folder
+  project          project name
+
+flags:
+  -h, --help       show this help message and exit
+
+optional arguments:
+  -x, --opts       RDS file containing argument values
+  -d, --dims       npcs in Seurat::RunPCA, default is 50 [default: 50]
+  -n, --nfeatures  number of variable features to use for scaledata and
+                   pca, default is 2000 [default: 2000]
+```
+### Examples
+```sh
+Rscript remove-doublet.R examples/input.rds ~/tests/doublet-removal test
 ```
