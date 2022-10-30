@@ -1,4 +1,4 @@
-# Quality Control
+## ### # Quality Control
 
 > Tools: Seurat、DoubletFinder
 
@@ -77,4 +77,43 @@ optional arguments:
 ### Examples
 ```sh
 Rscript remove-doublet.R examples/input.rds ~/tests/doublet-removal test
+```
+
+## Remove background RNA using SoupX
+### Usages
+```sh
+Rscript remove-background.R <raw> <filtered> <outdir> <project>
+
+
+scRNA-seq Background RNA Removal using SoupX
+
+positional arguments:
+  raw         cellranger raw_feature_bc_matrix folder
+  filtered    cellranger filtered_feature_bc_matrix folder
+  outdir      output result folder
+  project     project name
+
+flags:
+  -h, --help  show this help message and exit
+```
+
+### Examples
+```sh
+# testdata 
+wget https://cf.10xgenomics.com/samples/cell-exp/2.1.0/pbmc4k/pbmc4k_raw_gene_bc_matrices.tar.gz
+tar -zxvf pbmc4k_raw_gene_bc_matrices.tar.gz
+wget https://cf.10xgenomics.com/samples/cell-exp/2.1.0/pbmc4k/pbmc4k_filtered_gene_bc_matrices.tar.gz
+tar -zxvf pbmc4k_filtered_gene_bc_matrices.tar.gz
+# run 
+Rscript remove-background.R ./raw_gene_bc_matrices/GRCh38 ./filtered_gene_bc_matrices/GRCh38 background-removal pbmc4k
+```
+
+#### Outputs
+```
+├── pbmc4k.bkremoval.SoupX.pdf  # features
+└── soupx_filtered_matrix       # count matrix after soupx
+    ├── barcodes.tsv
+    ├── genes.tsv
+    └── matrix.mtx
+├── clustering                  # cluster informations
 ```
