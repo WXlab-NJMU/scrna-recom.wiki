@@ -1,4 +1,4 @@
-## ### # Quality Control
+# Quality Control
 
 > Tools: Seurat、DoubletFinder
 
