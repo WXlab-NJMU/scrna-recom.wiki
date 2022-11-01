@@ -37,3 +37,6 @@ options:
 ├── 05_pca.pdf                             # pca plot
 └── 05_umap.pdf                            # umap plot
 ```
+<img alt="quality control" src="https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/basic-qc.png" width="30%" height="20%">
+<img alt="pcs" src="https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/basic-pcs.png" width="30%" height="20%">
+<img alt="umap" src="https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/basic-umap.png" width="30%" height="20%">
