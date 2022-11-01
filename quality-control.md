@@ -66,7 +66,7 @@ qc
 └── stim.barcodes.csv        # sample barcodes after qc
 ```
 
-<img alt="quality control" src="https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/qc.png" width="40%" height="30%">
+<img alt="quality control" src="https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/qc.png" width="50%" height="30%">
 
 ***
 
@@ -109,6 +109,7 @@ remove-doublet
 ```
 <img alt="doublet removal" src="https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/doublet-1.png" width="30%" height="20%">
 <img alt="doublet removal" src="https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/doublet-2.png" width="30%" height="20%">
+
 ***
 
 ## Remove background RNA using SoupX
