@@ -56,17 +56,17 @@ optional arguments:
 
 ```sh
  # SingleR
- Rscript anno-celltype.R input.rds ~/tests/annotation test --method SingleR --species Human --reference combined --level main
+ Rscript anno-celltype.R examples/two-samples.rds ~/tests/annotation test --method SingleR --species Human --reference MonacoImmuneData --level main
 
  # scCATCH
- Rscript anno-celltype.R input.rds ~/tests/annotation test --method scCATCH --species Human --tissue Blood --minpct 0.25 --logfc 0.25 --pvalue 
+ Rscript anno-celltype.R examples/two-samples.rds ~/tests/annotation test --method scCATCH --species Human --tissue Blood --minpct 0.25 --logfc 0.25 --pvalue 
  0.05
  
  # CellMarker
- Rscript anno-celltype.R input.rds ~/tests/annotation test --method CellMarker --species Human --tissue Blood
+ Rscript anno-celltype.R examples/two-samples.rds ~/tests/annotation test --method CellMarker --species Human --tissue Blood
 
  # SelfMarker
- Rscript anno-celltype.R input.rds ~/tests/annotation test --method SelfMarker --species Human --tissue Blood --markerfile examples/self_markers.xlsx
+ Rscript anno-celltype.R examples/two-samples.rds ~/tests/annotation test --method SelfMarker --species Human --tissue Blood --markerfile examples/self_markers.xlsx
 
 ```
 
