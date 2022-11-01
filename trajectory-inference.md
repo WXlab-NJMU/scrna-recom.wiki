@@ -6,7 +6,7 @@
 ```sh
 scrna-trajectory <indir> <outdir> <h5ad> <gtf>
 
-Run trajectory analysis with `scVelo`
+Run trajectory analysis with scVelo
 
 positional arguments:
   indir                cellranger directory, including outs and outs/analysis
