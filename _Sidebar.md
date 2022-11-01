@@ -22,5 +22,6 @@ Excutable commands are available under the current environment after installatio
 
 ### [raw data analysis](https://github.com/WXlab-NJMU/scrna-recom/wiki/raw-data-analysis)
 ### [basic analysis: qc, reduction, and clustering](https://github.com/WXlab-NJMU/scrna-recom/wiki/basic-analysis)
-
-
+### [trajectory inference](https://github.com/WXlab-NJMU/scrna-recom/wiki/trajectory-inference)
+### [regulon analysis](https://github.com/WXlab-NJMU/scrna-recom/wiki/regulon-analysis)
+### [metabolic analysis](https://github.com/WXlab-NJMU/scrna-recom/wiki/metabolic-analysis)
