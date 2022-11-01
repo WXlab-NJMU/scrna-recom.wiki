@@ -9,14 +9,16 @@ conda install mamba -n base -c conda-forge
 
 - Python environment
 ```sh
-mamba env create -f scrna-recom_centos.yaml -n scrna-recom
+# linux
+mamba env create -f scrna-recom_linux.yaml -n scrna-recom
+# macOS
+mamba env create -f scrna-recom_macos.yaml -n scrna-recom
 ```
 
 - R environment
 ```sh
 # install R packages to scrna-recom environment
 mamba activate scrna-recom
-make conda-r
 make r-pkgs
 ```
 
@@ -37,7 +39,7 @@ remove.packages("scrnaRecom")
 ```sh
 # install
 git clone git@github.com:WXlab-NJMU/scrna-recom.git
-pip install -e scrna-recom
+cd scrna-recom && python setup.py install
 # uninstall
 pip uninstall pyscrnarecom
 ```
