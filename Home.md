@@ -1,7 +1,7 @@
 # scrna-recom
 > A collected resource for scRNA-seq data analysis with biomedical applications 
 
-## packages
+## Packages
 We provide two packages wrapped with common used tools in scRNA-seq analysis.
 - ***scrnaRecom (R)***
   - **quality control**: DoubletFinder, Seurat
@@ -19,6 +19,23 @@ We provide two packages wrapped with common used tools in scRNA-seq analysis.
   - **trajectory prediction**: scVelo
   - **metabolic analysis**: scFEA
 
+## Installation
+[Details](https://github.com/WXlab-NJMU/scrna-recom/wiki/install)
+> Please add the library exec directory to `PATH`
 
+## Usage
+### scrnaRecom
+> Excutable commands are available under the **scrnaRecom/exec** folder after installation.
+#### [quality control](https://github.com/WXlab-NJMU/scrna-recom/wiki/quality-control)
+#### [integration](https://github.com/WXlab-NJMU/scrna-recom/wiki/integration)
+#### [reduction and clustering](https://github.com/WXlab-NJMU/scrna-recom/wiki/clustering)
+#### [cell annotation](https://github.com/WXlab-NJMU/scrna-recom/wiki/annotation)
+
+
+### pyscrnarecom
+> Excutable commands are available under the current environment after installation.
+
+#### [raw data analysis](https://github.com/WXlab-NJMU/scrna-recom/wiki/raw-data-analysis)
+#### [basic analysis: qc, reduction, and clustering](https://github.com/WXlab-NJMU/scrna-recom/wiki/basic-analysis)
 
 
