@@ -44,19 +44,28 @@ optional arguments:
 
 ```
 sample,path,qc
-ctrl,examples/ctrl,max.genes=6000&max.mt=15
-stim,examples/stim,
+ctrl,examples/ctrl,min.genes=10&min.counts=10&max.mt=15
+stim,examples/stim,min.genes=10&min.counts=10
 ```
 
 ### Examples
 ```sh
-# edit the path in `qc.input.csv` to absolute path
+# testdata
+## edit the path in `qc.input.csv` to absolute path
 # run
-quality-control.R examples/qc.input.csv ~/tests/quality-control test
+quality-control.R examples/qc.input.csv qc pbmc
 ```
 #### Ouputs
 ```sh
+qc
+├── pbmc.qc.rds              # seurat object after qc
+├── pbmc.qc.stat.csv         # qc statistics
+├── pbmc.qc_after.pdf        # plot after qc
+├── pbmc.qc_before.pdf       # plot before qc
+├── ctrl.barcodes.csv        # sample barcodes after qc
+└── stim.barcodes.csv        # sample barcodes after qc
 ```
+![quality control figures](https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/qc.png)
 
 ## Remove doublet using DoubletFinder
 ### Usages
