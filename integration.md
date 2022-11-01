@@ -41,5 +41,5 @@ integraion
 ├── pbmc.debatch.seurat-cca.dim=30.pdf      # seurat cca integration figures 
 └── pbmc.debatch.seurat-cca.dim=30.rds      # seurat cca integration results
 ```
-[before integration](https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/integration-before.png)
-[after integration](https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/integration-after.png)
+<img alt="before integration" src="https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/integration-before.png" width="400px" height="300px">
+<img alt="after integration" src="https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/integration-after.png" width="400px" height="300px">
