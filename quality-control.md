@@ -53,7 +53,7 @@ stim,examples/stim,min.genes=10&min.counts=10
 # testdata
 ## edit the path in `qc.input.csv` to absolute path
 # run
-quality-control.R examples/qc.input.csv qc pbmc
+quality-control.R examples/qc.input.csv ~/test/qc pbmc
 ```
 #### Ouputs
 ```sh
@@ -65,7 +65,7 @@ qc
 ├── ctrl.barcodes.csv        # sample barcodes after qc
 └── stim.barcodes.csv        # sample barcodes after qc
 ```
-![quality control figures](https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/qc.png)
+![quality control](https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/qc.png)
 
 ## Remove doublet using DoubletFinder
 ### Usages
@@ -94,7 +94,18 @@ remove-doublet.R examples/input.rds ~/tests/doublet-removal test
 ```
 #### Ouputs
 ```sh
+remove-doublet
+├── pbmc.dedoublet.rds                   # seurat object after doublet removal
+├── pbmc.dedoublet.stat.csv              # statistics
+├── ctrl.dedoublet.dims=30.after.rds     # sample ctrl after doublet removal
+├── ctrl.dedoublet.dims=30.pdf           # sample ctrl figures in doublet removal
+├── ctrl.dedoublet.dims=30.stat.csv      # sample ctrl statistics in doublet removal
+├── stim.dedoublet.dims=30.after.rds     # sample stim after doublet removal
+├── stim.dedoublet.dims=30.pdf           # sample stim figures in doublet removal
+└── stim.dedoublet.dims=30.stat.csv      # sample stim statistics in doublet removal
 ```
+![doublet removal](https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/doublet-1.png)
+![doublet removal](https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/doublet-2.png)
 
 ## Remove background RNA using SoupX
 ### Usages
