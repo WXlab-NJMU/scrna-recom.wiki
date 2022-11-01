@@ -28,5 +28,18 @@ optional arguments:
 
 ## Examples
 ```sh
-correct-batch.R examples/input.rds ~/tests/integraion tests
+correct-batch.R examples/input.rds ~/tests/integraion pbmc
 ```
+
+### Outputs
+```sh
+integraion
+├── pbmc.debatch.harmony.dim=30.pdf         # harmony integration figures 
+├── pbmc.debatch.harmony.dim=30.rds         # harmony integration results 
+├── pbmc.debatch.liger.dim=30.pdf           # liger integration figures 
+├── pbmc.debatch.liger.dim=30.rds           # liger integration results
+├── pbmc.debatch.seurat-cca.dim=30.pdf      # seurat cca integration figures 
+└── pbmc.debatch.seurat-cca.dim=30.rds      # seurat cca integration results
+```
+[before integration](https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/integration-before.png)
+[after integration](https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/integration-after.png)
