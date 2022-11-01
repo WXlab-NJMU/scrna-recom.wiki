@@ -25,7 +25,3 @@ options:
 
 ```
 
-## Outputs
-```sh
-
-```
