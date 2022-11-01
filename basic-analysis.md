@@ -26,4 +26,14 @@ options:
 
 ## Outputs
 ```sh
+├── 01_after_qc.rds                        # result after qc
+├── 01_qc.pdf
+├── 02_normalization.rds                   # result after normalization
+├── 03_feature_selection.rds               # result after feature selection
+├── 03_top10_features.pdf
+├── 04_scale.rds                           # result after scaling
+├── 05_determine_dimensionality.pdf 
+├── 05_dimension_reduction.rds             # result after dimension reduction
+├── 05_pca.pdf                             # pca plot
+└── 05_umap.pdf                            # umap plot
 ```
