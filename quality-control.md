@@ -133,7 +133,7 @@ tar -zxvf pbmc4k_raw_gene_bc_matrices.tar.gz
 wget https://cf.10xgenomics.com/samples/cell-exp/2.1.0/pbmc4k/pbmc4k_filtered_gene_bc_matrices.tar.gz
 tar -zxvf pbmc4k_filtered_gene_bc_matrices.tar.gz
 # run 
-remove-background.R ./raw_gene_bc_matrices/GRCh38 ./filtered_gene_bc_matrices/GRCh38 background-removal pbmc4k
+remove-background.R ./raw_gene_bc_matrices/GRCh38 ./filtered_gene_bc_matrices/GRCh38 ~/test/background-removal pbmc4k
 ```
 
 #### Outputs
@@ -145,3 +145,4 @@ remove-background.R ./raw_gene_bc_matrices/GRCh38 ./filtered_gene_bc_matrices/GR
     └── matrix.mtx
 ├── clustering                  # cluster informations
 ```
+![background RNA removal](https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/background-RNA.png)
