@@ -1,6 +1,6 @@
 # Quality Control
 
-> Tools: Seurat、DoubletFinder
+> Tools: Seurat、DoubletFinder、SoupX
 
 ## Quality control using Seurat
 
@@ -14,7 +14,7 @@ Two modes are supported:
 
 ### Usages
 ```sh
-Rscript quality-control.R <csv> <outdir> <project> [options]
+quality-control.R <csv> <outdir> <project> [options]
 
 
 scRNA-seq quality control using Seurat
@@ -50,13 +50,18 @@ stim,examples/stim,
 
 ### Examples
 ```sh
-Rscript quality-control.R examples/qc.input.csv ~/tests/quality-control test
+# edit the path in `qc.input.csv` to absolute path
+# run
+quality-control.R examples/qc.input.csv ~/tests/quality-control test
+```
+#### Ouputs
+```sh
 ```
 
 ## Remove doublet using DoubletFinder
 ### Usages
 ```sh
-Rscript remove-doublet.R <input> <outdir> <project> [options]
+remove-doublet.R <input> <outdir> <project> [options]
 
 
 scRNA-seq Doublet Removal using DoubletFinder
@@ -76,13 +81,16 @@ optional arguments:
 ```
 ### Examples
 ```sh
-Rscript remove-doublet.R examples/input.rds ~/tests/doublet-removal test
+remove-doublet.R examples/input.rds ~/tests/doublet-removal test
+```
+#### Ouputs
+```sh
 ```
 
 ## Remove background RNA using SoupX
 ### Usages
 ```sh
-Rscript remove-background.R <raw> <filtered> <outdir> <project>
+remove-background.R <raw> <filtered> <outdir> <project>
 
 
 scRNA-seq Background RNA Removal using SoupX
@@ -105,7 +113,7 @@ tar -zxvf pbmc4k_raw_gene_bc_matrices.tar.gz
 wget https://cf.10xgenomics.com/samples/cell-exp/2.1.0/pbmc4k/pbmc4k_filtered_gene_bc_matrices.tar.gz
 tar -zxvf pbmc4k_filtered_gene_bc_matrices.tar.gz
 # run 
-Rscript remove-background.R ./raw_gene_bc_matrices/GRCh38 ./filtered_gene_bc_matrices/GRCh38 background-removal pbmc4k
+remove-background.R ./raw_gene_bc_matrices/GRCh38 ./filtered_gene_bc_matrices/GRCh38 background-removal pbmc4k
 ```
 
 #### Outputs
