@@ -3,7 +3,7 @@
 
 ## Usages
 ```sh
-Rscript correct-batch.R <input> <outdir> <project> [options] 
+correct-batch.R <input> <outdir> <project> [options] 
 
 
 scRNA-seq Batch Correction using Seurat, Liger or Harmony
@@ -28,5 +28,5 @@ optional arguments:
 
 ## Examples
 ```sh
-Rscript correct-batch.R examples/input.rds ~/tests/integraion tests
+correct-batch.R examples/input.rds ~/tests/integraion tests
 ```
