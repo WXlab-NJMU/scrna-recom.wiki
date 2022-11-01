@@ -26,7 +26,3 @@ options:
   --aggr AGGR          whether to run aggr(normalize,reduction,cluster), please set True if using Loupe Viewer
 ```
 
-## Outputs
-```sh
-
-```
