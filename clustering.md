@@ -3,7 +3,7 @@
 
 ## Usages
 ```sh
- Rscript do-cluster.R <input> <outdir> <project> [options]
+do-cluster.R <input> <outdir> <project> [options]
 
 
 scRNA-seq Dimension Reduction and Clustering
@@ -27,5 +27,5 @@ optional arguments:
 
 ## Examples
 ```sh
-Rscript do-cluster.R examples/input.rds ~/tests/cluster test
+do-cluster.R examples/input.rds ~/tests/cluster test
 ```
