@@ -20,9 +20,5 @@ We provide two packages wrapped with common used tools in scRNA-seq analysis.
   - **metabolic analysis**: scFEA
 
 
-## Workflow
-
-<img src="https://github.com/Sue9104/scrna/blob/main/img/workflow.png" width="50%" height="80%">
-
 
 
