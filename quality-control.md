@@ -66,7 +66,7 @@ qc
 └── stim.barcodes.csv        # sample barcodes after qc
 ```
 
-<img alt="quality control" src="https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/qc.png" width="80%" height="100%">
+<img alt="quality control" src="https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/qc.png" width="50%" height="50%">
 
 ***
 
@@ -107,8 +107,8 @@ remove-doublet
 ├── stim.dedoublet.dims=30.pdf           # sample stim figures in doublet removal
 └── stim.dedoublet.dims=30.stat.csv      # sample stim statistics in doublet removal
 ```
-<img alt="doublet removal" src="https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/doublet-1.png" width="80%" height="100%">
-<img alt="doublet removal" src="https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/doublet-2.png" width="80%" height="100%">
+<img alt="doublet removal" src="https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/doublet-1.png" width="50%" height="50%">
+<img alt="doublet removal" src="https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/doublet-2.png" width="50%" height="50%">
 ***
 
 ## Remove background RNA using SoupX
@@ -150,4 +150,4 @@ remove-background.R ./raw_gene_bc_matrices/GRCh38 ./filtered_gene_bc_matrices/GR
 ├── clustering                  # cluster informations
 ```
 
-<img alt="background RNA removal" src="https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/background-RNA.png" width="80%" height="100%">
+<img alt="background RNA removal" src="https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/background-RNA.png" width="50%" height="50%">
