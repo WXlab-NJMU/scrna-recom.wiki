@@ -3,6 +3,9 @@
 Two packages are included: scrnaRecom (R) and pyscrnarecom (Python)
 ***
 
+## Installation[Installation](https://github.com/WXlab-NJMU/scrna-recom/wiki/install)
+*** 
+
 ## scrnaRecom
 Excutable commands are available under the **scrnaRecom/exec** folder after installation.
 
