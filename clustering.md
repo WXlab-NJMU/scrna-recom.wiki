@@ -29,3 +29,15 @@ optional arguments:
 ```sh
 do-cluster.R examples/input.rds ~/tests/cluster test
 ```
+
+### Outputs
+```sh
+cluster
+├── pbmc.cluster.fs=2000.ds=pca.dims=30.reso=0.80.clusters.tsv    # cluster statistics
+├── pbmc.cluster.fs=2000.ds=pca.dims=30.reso=0.80.pdf             # cluster figures
+├── pbmc.cluster.fs=2000.ds=pca.dims=30.reso=0.80.rds             # cluster object
+```
+
+[clusters](https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/cluster.png)
+[dimensionality](https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/dim.png)
+[pc distribution](https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/pcs.png)
