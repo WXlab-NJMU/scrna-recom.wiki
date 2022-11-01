@@ -79,5 +79,5 @@ annotation
 ├── test.celltype.SingleR.dataset=MonacoImmuneData.rds                       # annotation results
 ```
 
-[cluster annotation](https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/anno-1.png)
-[barcode annotation](https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/anno-1.png)
+<img alt="cluster annotationl" src="https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/anno-1.png" width="40%" height="20%">
+<img alt="barcode annotation" src="https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/anno-2.png" width="40%" height="20%">
