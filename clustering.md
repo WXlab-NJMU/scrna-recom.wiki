@@ -38,6 +38,6 @@ cluster
 ├── pbmc.cluster.fs=2000.ds=pca.dims=30.reso=0.80.rds             # cluster object
 ```
 
-[clusters](https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/cluster.png)
-[dimensionality](https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/dim.png)
-[pc distribution](https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/pcs.png)
+<img alt="clusters" src="https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/cluster.png" width="800px" height="400px">
+<img alt="dimensionality" src="https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/dim.png" width="500px" height="300px">
+<img alt="distribution" src="https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/pcs.png" width="400px" height="300px">
