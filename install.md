@@ -22,7 +22,10 @@ make r-pkgs
 
 ## scrnaRecom
 ```sh
+# install
 remotes::install_github("WXlab-NJMU/scrna-recom", subdir="scrna-recom")
+# uninstall
+remove.packages("scrnaRecom")
 ```
 > Excutable commands are available under the `scrnaRecom/exec` folder after installation. That could be one of the followings:
 > - $HOME/miniconda3/envs/scrna-recom/lib/R/library/scrnaRecom/exec (install under scrna-recom environment)
@@ -32,6 +35,10 @@ remotes::install_github("WXlab-NJMU/scrna-recom", subdir="scrna-recom")
 
 ## pyscrnarecom
 ```sh
+# install
+git clone git@github.com:WXlab-NJMU/scrna-recom.git
 pip install -e scrna-recom
+# uninstall
+pip uninstall pyscrnarecom
 ```
 > Excutable commands are available under the current environment.
