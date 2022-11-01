@@ -69,3 +69,15 @@ optional arguments:
  Rscript anno-celltype.R input.rds ~/tests/annotation test --method SelfMarker --species Human --tissue Blood --markerfile examples/self_markers.xlsx
 
 ```
+
+### Outputs
+```sh
+annotation
+├── test.celltype.SingleR.dataset=MonacoImmuneData.barcodes.detail.tsv       # barcode annotation statistics
+├── test.celltype.SingleR.dataset=MonacoImmuneData.clusters.detail.tsv       # cluster annotation statistics
+├── test.celltype.SingleR.dataset=MonacoImmuneData.pdf                       # annotation figures
+├── test.celltype.SingleR.dataset=MonacoImmuneData.rds                       # annotation results
+```
+
+[cluster annotation](https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/anno-1.png)
+[barcode annotation](https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/anno-1.png)
