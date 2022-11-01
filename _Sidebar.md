@@ -3,7 +3,7 @@
 Two packages are included: scrnaRecom (R) and pyscrnarecom (Python)
 ***
 
-## Installation[Installation](https://github.com/WXlab-NJMU/scrna-recom/wiki/install)
+## [Installation](https://github.com/WXlab-NJMU/scrna-recom/wiki/install)
 *** 
 
 ## scrnaRecom
