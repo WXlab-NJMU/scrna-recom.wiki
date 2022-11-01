@@ -4,6 +4,7 @@ Two packages are included: scrnaRecom (R) and pyscrnarecom (Python)
 ***
 
 ## [Installation](https://github.com/WXlab-NJMU/scrna-recom/wiki/install)
+Add library path to `PATH`
 *** 
 
 ## scrnaRecom
