@@ -26,14 +26,16 @@ optional arguments:
   -m, --method     SingleR, scCATCH, CellMarker, SelfMarker [default: SingleR]
   -s, --species    Human or Mouse [default: Human]
   -r, --reference  set when using SingleR, 
-                   HumanPrimaryCellAtlasData(general)、
-                   BlueprintEncodeData (pure stroma and immune)、
-                   MouseRNAseqData (low-resolution bulk tissues)、 
-                   DatabaseImmuneCellExpressionData(mouse immune cells with exhaustive coverage)、
-                   DatabaseImmuneCellExpressionData(CD4+ T cell subsets)、 
-                   NovershternHematopoieticData (greatest resolution for myeloid and progenitor cells)、 
-                   MonacoImmuneData (best coverages for a typical PBMC sample) 
+                   HumanPrimaryCellAtlasData(**microarray datasets derived from human primary cells and also contains pathogenic conditions)、
+                   BlueprintEncodeData (**quick intepretation for immune cell and not contain finer monocyte and dendritic cell subtypes)、
+                   DatabaseImmuneCellExpressionData(**CD4+ T cell subsets)、 
+                   NovershternHematopoieticData (**greatest resolution for myeloid and progenitor cells)、 
+                   MonacoImmuneData (**best coverages for a typical PBMC sample) 
+
+                   MouseRNAseqData (mouse, best suited to bulk tissue samples from brain, blood, or heart)、 
+                   ImmGen(mouse immune cells with exhaustive coverage)、
                   [default: combined]
+
   -l, --level      set when using SingleR, 
                    main (broad), fine (fine-grained), ont (standard in Cell Ontology)
                    [default: main]
