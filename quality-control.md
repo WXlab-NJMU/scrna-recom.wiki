@@ -109,7 +109,7 @@ remove-doublet
 └── stim.dedoublet.dims=30.stat.csv      # sample stim statistics in doublet removal
 ```
 <img alt="doublet removal" src="https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/doublet-1.png" width="30%" height="20%">
-<img alt="doublet removal" src="https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/doublet-2.png" width="30%" height="20%">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/17737347/226124230-cac92027-e80d-4b9e-a753-a07a7e35c40c.png">
 
 ***
 
