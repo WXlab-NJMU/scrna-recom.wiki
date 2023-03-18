@@ -67,6 +67,7 @@ qc
 ```
 
 <img alt="quality control" src="https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/qc.png" width="50%" height="30%">
+<img width="587" alt="image" src="https://user-images.githubusercontent.com/17737347/226115232-89dc0097-7269-4421-b467-06621db0190a.png">
 
 ***
 
