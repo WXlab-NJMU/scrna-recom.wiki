@@ -14,7 +14,7 @@ Excutable commands are available under the **scrnaRecom/exec** folder after inst
 ### [integration](https://github.com/WXlab-NJMU/scrna-recom/wiki/integration)
 ### [reduction and clustering](https://github.com/WXlab-NJMU/scrna-recom/wiki/clustering)
 ### [cell annotation](https://github.com/WXlab-NJMU/scrna-recom/wiki/annotation)
-
+### [cell communication](https://github.com/WXlab-NJMU/scrna-recom/wiki/communication)
 ***
 
 ## pyscrnarecom
