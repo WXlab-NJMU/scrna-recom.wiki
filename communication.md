@@ -11,7 +11,7 @@
 scRNA-seq Cell Communication Analysis using CellChat
 
 positional arguments:
-  infile         input SeuratObject rds
+  infile         input SeuratObject rds, Idents should be set to celltype
   outdir         output result folder
   project        project name
 
@@ -41,6 +41,6 @@ communication
 ├── test.interaction.cellchat.inferred_network_pathway.tsv
 └── test.interaction.cellchat.output.pdf
 ```
-
-<img alt="cluster annotationl" src="https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/anno-1.png" width="40%" height="20%">
-<img alt="barcode annotation" src="https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/anno-2.png" width="40%" height="20%">
+<img width="876" alt="image" src="https://github.com/WXlab-NJMU/scrna-recom/assets/17737347/4b63ae36-51a9-423b-b764-92663231074a">
+<img width="693" alt="image" src="https://github.com/WXlab-NJMU/scrna-recom/assets/17737347/8e805889-a471-4e22-a436-1b570ce9b4f6">
+<img width="821" alt="image" src="https://github.com/WXlab-NJMU/scrna-recom/assets/17737347/b90c5607-0fda-4455-9005-ed571e606ca4">
