@@ -35,10 +35,11 @@ optional arguments:
 ### Outputs
 ```sh
 communication
-├── test.celltype.SingleR.dataset=MonacoImmuneData.barcodes.detail.tsv       # barcode annotation statistics
-├── test.celltype.SingleR.dataset=MonacoImmuneData.clusters.detail.tsv       # cluster annotation statistics
-├── test.celltype.SingleR.dataset=MonacoImmuneData.pdf                       # annotation figures
-├── test.celltype.SingleR.dataset=MonacoImmuneData.rds                       # annotation results
+├── test.interaction.cellchat.init.rds
+├── test.interaction.cellchat.infer.rds
+├── test.interaction.cellchat.inferred_network_ligands.tsv
+├── test.interaction.cellchat.inferred_network_pathway.tsv
+└── test.interaction.cellchat.output.pdf
 ```
 
 <img alt="cluster annotationl" src="https://github.com/WXlab-NJMU/scrna-recom/blob/main/img/anno-1.png" width="40%" height="20%">
