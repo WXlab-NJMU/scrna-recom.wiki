@@ -10,16 +10,16 @@ conda install mamba -n base -c conda-forge
 - Python environment
 ```sh
 # linux
-mamba env create -f scrna-recom_linux.yaml -n scrna-recom
-# macOS
-mamba env create -f scrna-recom_macos.yaml -n scrna-recom
+mamba env create -f build/scrna-recom_linux.yaml -n scrna-recom
+# mac osx-64
+mamba env create -f build/scrna-recom_osx-64.yaml -n scrna-recom
 ```
 
 - R environment
 ```sh
 # install R packages to scrna-recom environment
 mamba activate scrna-recom
-make r-pkgs
+Rscript  build/install-r-pkgs.R
 ```
 
 ## scrnaRecom
