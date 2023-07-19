@@ -10,7 +10,7 @@ conda install mamba -n base -c conda-forge
 - Python environment
 ```sh
 # linux
-mamba env create -f build/scrna-recom_linux.yaml -n scrna-recom
+mamba env create -f build/scrna-recom_linux-64.yaml -n scrna-recom
 # mac osx-64
 mamba env create -f build/scrna-recom_osx-64.yaml -n scrna-recom
 ```
